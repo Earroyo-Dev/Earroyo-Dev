@@ -12,7 +12,7 @@
 
 ### GitHub activity
 
-<p align="center"><img src="github-metrics.svg" alt="GitHub activity metrics for Earroyo-Dev"></p>
+<img src="github-metrics.svg" alt="GitHub activity metrics for Earroyo-Dev">
 
 ### About me
 
