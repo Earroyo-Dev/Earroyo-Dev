@@ -12,11 +12,17 @@
 
 ### About me
 
-- 💼 **Junior Software Developer at [T-ROC](https://github.com/Trocdigital)** (since Jan 2026) — I build reactive interfaces in Svelte 5, TypeScript and Tailwind CSS for the **Navigator** and **Retail360** enterprise retail platforms, and contribute to **Navigator-API**, the Python framework behind their backend.
-- 🏭 Previously led the team that delivered a **Laravel + MySQL order-management system** for a textile manufacturer: customers, suppliers, quotes, inventory and real-time production tracking.
-- 🎓 Studying **Computer Science Engineering** (expected 2027).
-- 🤖 Working with AI agents and AI-assisted development (Claude, Codex).
-- 🌎 Spanish (native) · English (professional) · German (elementary)
+💼 **Now — Junior Software Developer at [T-ROC](https://github.com/Trocdigital)** · since Jan 2026<br>
+I build reactive interfaces in Svelte 5, TypeScript and Tailwind CSS for the **Navigator** and **Retail360** enterprise retail platforms, and contribute to **Navigator-API**, the Python framework behind their backend.
+
+🏭 **Before — Software Project Lead at Manufacturas R.J. Atlántico** · 2022 – 2025<br>
+Led the team that delivered a **Laravel + MySQL order-management system** for a textile manufacturer: customers, suppliers, quotes, inventory and real-time production tracking.
+
+🎓 **Studying** — Computer Science Engineering (expected 2027)
+
+🤖 **AI** — Working with AI agents and AI-assisted development (Claude, Codex)
+
+🌎 **Languages** — Spanish (native) · English (professional) · German (elementary)
 
 ### Tech stack
 
