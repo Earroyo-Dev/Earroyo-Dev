@@ -10,6 +10,10 @@
 
 ---
 
+### GitHub activity
+
+<p align="center"><img src="github-metrics.svg" alt="GitHub activity metrics for Earroyo-Dev"></p>
+
 ### About me
 
 💼 **Now — Junior Software Developer at [T-ROC](https://github.com/Trocdigital)** · since Jan 2026<br>
@@ -60,10 +64,6 @@ Led the team that delivered a **Laravel + MySQL order-management system** for a 
 ### Featured project
 
 **[Afternoon at the Pool](https://github.com/Earroyo-Dev/afternoon-at-the-pool)** — a small game I build in my spare time, packaged for Ubuntu (`.deb`), Linux and Windows, developed spec-first.
-
-### GitHub activity
-
-<p align="center"><img src="github-metrics.svg" alt="GitHub activity metrics for Earroyo-Dev"></p>
 
 ---
 
