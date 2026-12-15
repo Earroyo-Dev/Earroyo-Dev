@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Emmanuel 👋</h1>
 <p align="center">
-  <b>Software Developer · Frontend (Svelte 5, React, TypeScript) · Python &amp; PostgreSQL</b><br>
+  <b>Software Developer · Frontend (Svelte 5, React, TypeScript) · Python, PostgreSQL &amp; MySQL</b><br>
   Acarigua, Venezuela · Remote
 </p>
 
