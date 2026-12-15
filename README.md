@@ -61,6 +61,10 @@ Led the team that delivered a **Laravel + MySQL order-management system** for a 
 
 **[Afternoon at the Pool](https://github.com/Earroyo-Dev/afternoon-at-the-pool)** — a small game I build in my spare time, packaged for Ubuntu (`.deb`), Linux and Windows, developed spec-first.
 
+### GitHub activity
+
+<p align="center"><img src="github-metrics.svg" alt="GitHub activity metrics for Earroyo-Dev"></p>
+
 ---
 
 <p align="center"><i>Most of my day-to-day work lives in private repositories, so the contribution graph shows it without the code.</i></p>
