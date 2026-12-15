@@ -22,7 +22,7 @@ Led the team that delivered a **Laravel + MySQL order-management system** for a 
 
 🤖 **AI** — Working with AI agents and AI-assisted development (Claude, Codex)
 
-🦜 **Open source** — contributor to [ai-parrot](https://github.com/phenobarbital/ai-parrot), a Python library for chatbots and AI agents (100+ commits, 14 merged PRs)
+🦜 **Open source** — contributor to [ai-parrot](https://github.com/phenobarbital/ai-parrot), a Python library for chatbots and AI agents (100+ commits)
 
 🌎 **Languages** — Spanish (native) · English (professional) · German (elementary)
 
